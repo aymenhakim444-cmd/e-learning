@@ -1,0 +1,18 @@
+.dashboard-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.dashboard-body {
+  display: flex;
+  flex: 1;
+  padding-top: 70px; /* offset for navbar */
+}
+
+.dashboard-content {
+  flex: 1;
+  padding: 32px;
+  background-color: var(--background);
+  min-height: 100%;
+}

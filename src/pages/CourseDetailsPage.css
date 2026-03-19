@@ -1,0 +1,137 @@
+.course-hero {
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  margin-bottom: 64px;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(90deg, rgba(15,23,42,0.95) 0%, rgba(15,23,42,0.7) 100%);
+  display: flex;
+  align-items: center;
+}
+
+.badge-cat {
+  background-color: rgba(255,255,255,0.2);
+  color: white;
+  margin-bottom: 16px;
+}
+
+.course-title-huge {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 24px;
+  max-width: 800px;
+}
+
+.course-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #E2E8F0;
+  font-weight: 500;
+}
+
+.text-warning {
+  color: #F59E0B;
+}
+
+.course-short-desc {
+  color: #CBD5E1;
+  font-size: 1.125rem;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.page-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 64px;
+  padding-bottom: 100px;
+}
+
+.course-section {
+  margin-bottom: 48px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  background-color: var(--surface);
+  padding: 32px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+}
+
+.feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+.course-sidebar {
+  position: relative;
+}
+
+.enroll-card {
+  position: sticky;
+  top: 100px;
+  background-color: var(--surface);
+  padding: 32px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border);
+}
+
+.enroll-price {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.enroll-desc {
+  color: var(--text-muted);
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.w-100 {
+  width: 100%;
+}
+
+.enroll-perks {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.enroll-perks li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 992px) {
+  .page-content {
+    grid-template-columns: 1fr;
+  }
+}

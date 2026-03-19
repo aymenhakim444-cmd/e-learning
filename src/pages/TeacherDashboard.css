@@ -1,0 +1,114 @@
+.dashboard-tabs {
+  display: flex;
+  gap: 32px;
+  border-bottom: 2px solid var(--border);
+  margin-bottom: 32px;
+}
+
+.tab-btn {
+  padding: 16px 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+}
+
+.tab-btn:hover {
+  color: var(--text-main);
+}
+
+.tab-btn.active {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+}
+
+.teacher-course-item {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background-color: var(--surface);
+  padding: 24px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  margin-bottom: 16px;
+}
+
+.tc-thumb {
+  width: 120px;
+  height: 80px;
+  background-color: var(--background);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tc-details {
+  flex: 1;
+}
+
+.tc-details h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--text-main);
+}
+
+.tc-details p {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+.tc-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.text-danger {
+  color: #EF4444;
+  border-color: #FCA5A5;
+}
+
+.text-danger:hover {
+  background-color: #FEF2F2;
+  color: #DC2626;
+  border-color: #EF4444;
+}
+
+.mt-4 {
+  margin-top: 24px;
+}
+
+.create-course-mockup {
+  margin-top: 48px;
+}
+
+.upload-area {
+  border: 2px dashed var(--border);
+  border-radius: var(--radius-lg);
+  padding: 64px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--surface);
+  transition: all 0.2s;
+}
+
+.upload-area:hover {
+  border-color: var(--primary);
+  background-color: var(--primary-light);
+}
+
+.upload-area h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+
+.upload-area p {
+  color: var(--text-muted);
+}
